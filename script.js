@@ -132,7 +132,7 @@ function actualizarContador() {
 // Celebración final
 function mostrarCelebracion() {
     message.textContent =
-        "🎉 ¡ENHORABUENA! HAS DESCUBIERTO LAS 11 PRUEBAS 🎄";
+        "HAS DESCUBIERTO LAS 11 PRUEBAS";
 
     message.classList.add("completed");
 }
